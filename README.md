@@ -19,7 +19,7 @@
 - Hides when a window reaches into its area, including maximised windows
 - One Swift file, no third-party apps
 - Starts at login
-- Light: about 0.1% of one CPU core and 8 MB of memory on an M6 Mac mini
+- Lightweight: a small background process that checks window positions twice a second
 
 ## 🚀 Install
 
